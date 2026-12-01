@@ -15,4 +15,4 @@ De notebook wordt als statische pagina gepubliceerd via GitHub Pages vanuit de m
 
 3. Commit && push `docs/`.
 
-Het script zet de figuren als losse PNG's in `docs/assets/figures/` (`figure-1.png`, `figure-2.png`, …).
+Figuren voor de paper worden door de notebook zelf opgeslagen met `fig.savefig("docs/assets/<naam>.png", ...)`; het build script laat die bestanden staan.
